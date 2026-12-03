@@ -33,7 +33,8 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         
         const targetElement = document.querySelector(targetId);
         if (targetElement) {
-            const headerHeight = document.querySelector('.site-header')?.offsetHeight || 70;
+            const header = document.querySelector('.site-header');
+            const headerHeight = window.matchMedia('(max-width: 820px)').matches ? (header?.offsetHeight || 0) : 0;
             const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - headerHeight;
             const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -141,38 +142,3 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
         revealObserver.observe(element);
     });
 }
-
-
-// Switch between focused portfolio views instead of presenting one long page.
-(() => {
-    const views = Array.from(document.querySelectorAll('main > section'));
-    const links = Array.from(document.querySelectorAll('.nav__link, .hero__actions a, .hero__links a, .site-footer a, a.btn'));
-    if (!views.length) return;
-    const setView = id => {
-        const target = document.getElementById(id);
-        if (!target || !views.includes(target)) return false;
-        document.body.classList.add('section-mode');
-        views.forEach(view => {
-            const current = view === target;
-            view.classList.toggle('is-current', current);
-            view.setAttribute('aria-hidden', String(!current));
-        });
-        document.querySelectorAll('.nav__link').forEach(link => {
-            const active = link.getAttribute('href') === '#' + id;
-            link.classList.toggle('is-active', active);
-            if (active) link.setAttribute('aria-current', 'page');
-            else link.removeAttribute('aria-current');
-        });
-        window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-        return true;
-    };
-    document.addEventListener('click', event => {
-        const link = event.target.closest('a[href^="#"]');
-        if (!link) return;
-        const id = link.getAttribute('href').slice(1);
-        if (setView(id)) event.preventDefault();
-    });
-    const initial = location.hash.slice(1);
-    setView(initial && document.getElementById(initial) ? initial : 'hero');
-    window.addEventListener('hashchange', () => setView(location.hash.slice(1) || 'hero'));
-})();
