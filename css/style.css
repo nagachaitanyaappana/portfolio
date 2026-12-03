@@ -630,3 +630,45 @@ body.section-mode .section__header { margin-top:0; }
   .exploring__grid,.github__links { grid-template-columns:1fr; }
   .exploring-card,.github-card { padding:1rem; }
 }
+
+
+/* Readability refinement: reduce oversized typography and card proportions */
+.hero__content,.hero-panel { min-height:330px; }
+.hero__title { font-size:clamp(2.7rem,4.5vw,4.55rem); line-height:1.02; }
+.hero__subtitle { font-size:.98rem; }
+.hero__description { font-size:.91rem; line-height:1.65; }
+.hero__eyebrow { margin-bottom:1.1rem; }
+.avatar { width:82px; height:82px; margin-bottom:1.1rem; }
+.section { padding-block:2rem; }
+.section__title { font-size:clamp(1.8rem,3.2vw,2.55rem); }
+.section__description { font-size:.9rem; }
+.about__content { gap:.8rem 1.25rem; padding:1.4rem; }
+.about__content p:first-child { font-size:.98rem; line-height:1.7; }
+.about__content p { font-size:.9rem; line-height:1.65; }
+.skill-group { padding:1.1rem 1.2rem; }
+.skill-group__title { font-size:.7rem; }
+.skill-tag { font-size:.7rem; padding:.32rem .55rem; }
+.project-card { padding:1.2rem; }
+.project-card__title { font-size:1.15rem; }
+.project-card__description { font-size:.84rem; line-height:1.6; }
+.project-tag { font-size:.63rem; }
+.experience-card p,.timeline-item__content p { font-size:.9rem; line-height:1.65; }
+.experience-card__title { font-size:1.25rem; }
+.timeline-item__title { font-size:.98rem; }
+.exploring-card,.github-card { padding:1.05rem; }
+.exploring-card h3,.github-card h3 { font-size:.94rem; }
+.exploring-card p,.github-card p { font-size:.81rem; line-height:1.6; }
+.contact__content > p { font-size:.9rem; line-height:1.65; }
+.contact-link { font-size:.8rem; }
+.hero-panel__body { font-size:.8rem; line-height:1.8; }
+@media(max-width:820px) {
+  .hero__content,.hero-panel { min-height:0; }
+  .hero__title { font-size:clamp(2.6rem,7vw,4rem); }
+}
+@media(max-width:600px) {
+  .hero__title { font-size:clamp(2.25rem,10vw,3.3rem); }
+  .section { padding-block:1.2rem; }
+  .section__title { font-size:1.8rem; }
+  .about__content p:first-child { font-size:.92rem; }
+  .project-card__title { font-size:1.08rem; }
+}
