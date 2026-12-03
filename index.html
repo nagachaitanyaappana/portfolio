@@ -11,8 +11,8 @@
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
     
-    <header class="site-header">
-        <nav class="nav container" aria-label="Main navigation">
+    <header class="site-header site-rail">
+        <nav class="nav container" aria-label="Main navigation"><div class="rail-caption">PORTFOLIO / 2026</div>
             <div class="nav__brand">
                 <a href="#hero" class="nav__logo">Appana Naga Chaitanya</a>
             </div>
@@ -22,20 +22,20 @@
                 <span class="nav__toggle-bar"></span>
             </button>
             <ul class="nav__menu" id="navMenu">
-                <li class="nav__item"><a href="#hero" class="nav__link is-active">Home</a></li>
-                <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
-                <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
-                <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
-                <li class="nav__item"><a href="#experience" class="nav__link">Experience</a></li>
-                <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
-                <li class="nav__item"><a href="#resume" class="nav__link nav__link--contact">Resume</a></li>
+                <li class="nav__item"><a href="#hero" class="nav__link is-active"><span class="nav-index">01</span>Overview</a></li>
+                <li class="nav__item"><a href="#about" class="nav__link"><span class="nav-index">02</span>Profile</a></li>
+                <li class="nav__item"><a href="#skills" class="nav__link"><span class="nav-index">03</span>Toolkit</a></li>
+                <li class="nav__item"><a href="#projects" class="nav__link"><span class="nav-index">04</span>Selected work</a></li>
+                <li class="nav__item"><a href="#experience" class="nav__link"><span class="nav-index">05</span>Journey</a></li>
+                <li class="nav__item"><a href="#contact" class="nav__link"><span class="nav-index">06</span>Contact</a></li>
+                <li class="nav__item"><a href="#resume" class="nav__link nav__link--contact"><span class="nav-index">↗</span>Resume</a></li>
             </ul>
         </nav>
     </header>
 
-    <main id="main">
-        <section id="hero" class="hero">
-            <div class="container hero__layout">
+    <main id="main" class="workspace"><div class="workspace__topline"><span>PERSONAL PORTFOLIO</span><span class="workspace__availability"><i></i> Open to learning & collaboration</span></div>
+        <section id="hero" class="hero view view--overview">
+            <div class="container hero__layout"><div class="hero__number">01 <span>/ OVERVIEW</span></div>
                 <div class="hero__content">
                     <div class="avatar" id="avatar"><span class="avatar__initials" aria-hidden="true">NC</span></div>
                     <p class="hero__eyebrow"><span class="status-dot"></span> Computer Engineering Student · Kakinada, India</p>
@@ -64,7 +64,7 @@
             </div>
         </section>
 
-        <section id="about" class="section">
+        <section id="about" class="section view view--profile">
             <div class="container">
                 <header class="section__header">
                     <h2 class="section__title">About</h2>
@@ -77,7 +77,7 @@
             </div>
         </section>
 
-        <section id="skills" class="section section--alt">
+        <section id="skills" class="section view view--toolkit">
             <div class="container">
                 <header class="section__header">
                     <h2 class="section__title">Skills</h2>
@@ -130,7 +130,7 @@
             </div>
         </section>
 
-        <section id="projects" class="section">
+        <section id="projects" class="section view view--work">
             <div class="container">
                 <header class="section__header">
                     <h2 class="section__title">Projects</h2>
@@ -279,7 +279,7 @@
             </div>
         </section>
 
-        <section id="experience" class="section section--alt">
+        <section id="experience" class="section view view--journey">
             <div class="container">
                 <header class="section__header">
                     <h2 class="section__title">Experience &amp; Education</h2>
@@ -312,7 +312,7 @@
             </div>
         </section>
 
-        <section id="resume" class="section">
+        <section id="resume" class="section view view--resume">
             <div class="container">
                 <header class="section__header">
                     <h2 class="section__title">Resume</h2>
@@ -330,7 +330,7 @@
             </div>
         </section>
 
-        <section id="exploring" class="section section--alt">
+        <section id="exploring" class="section view view--exploring">
             <div class="container">
                 <header class="section__header"><h2 class="section__title">Currently Exploring</h2><p class="section__description">Topics I enjoy learning about and experimenting with.</p></header>
                 <div class="exploring__grid">
@@ -342,13 +342,13 @@
             </div>
         </section>
 
-        <section id="beyond-coding" class="section">
+        <section id="beyond-coding" class="section view view--personal">
             <div class="container"><header class="section__header"><h2 class="section__title">Beyond Coding</h2></header>
                 <div class="about__content"><p>I enjoy exploring Linux systems, customising desktop environments, understanding how software works under the hood, and experimenting across desktop, web, and Android platforms.</p><p>I also like learning by building practical experiments and troubleshooting real-world technical problems.</p></div>
             </div>
         </section>
 
-        <section id="github" class="section section--alt">
+        <section id="github" class="section view view--github">
             <div class="container"><header class="section__header"><h2 class="section__title">GitHub &amp; Open Work</h2><p class="section__description">Explore my code and public projects.</p></header>
                 <div class="github__links">
                     <a class="github-card" href="https://github.com/nagachaitanyaappana" target="_blank" rel="noopener noreferrer"><h3>GitHub Profile</h3><p>Browse my repositories and ongoing experiments.</p><span>github.com/nagachaitanyaappana ↗</span></a>
@@ -358,7 +358,7 @@
             </div>
         </section>
 
-        <section id="contact" class="section">
+        <section id="contact" class="section view view--contact">
             <div class="container">
                 <header class="section__header">
                     <h2 class="section__title">Contact</h2>
@@ -374,7 +374,7 @@
                 </div>
             </div>
         </section>
-    </main>
+    </div>
 
     <footer class="site-footer">
         <div class="container footer__content">
