@@ -532,3 +532,101 @@ body.section-mode .section__header { margin-top:0; }
   .site-rail .nav { min-height:64px; }
   .site-rail .nav__logo { font-size:.78rem; }
 }
+
+
+/* Final component sizing pass */
+:root { --card-radius:16px; }
+.workspace { padding-bottom:2.5rem; }
+.workspace__topline { min-height:56px; }
+.hero { padding-block:2.25rem 2.5rem; }
+.hero__layout { gap:1rem; }
+.hero__content,.hero-panel {
+  min-height:390px; padding:clamp(1.5rem,3vw,2.5rem);
+  border-radius:var(--card-radius);
+}
+.hero__title { font-size:clamp(3rem,5.2vw,5.1rem); }
+.hero-panel__body { max-width:100%; }
+.section { padding-block:2.5rem; }
+.section > .container { max-width:1120px; }
+.section__header { margin-bottom:1.15rem; padding-bottom:.8rem; }
+.section__title { font-size:clamp(2rem,3.7vw,3rem); }
+.about__content {
+  grid-template-columns:1.1fr 1fr; gap:1rem 1.6rem;
+  padding:clamp(1.3rem,2.4vw,2rem); border-radius:var(--card-radius);
+}
+.about__content p { margin:0; }
+.about__content p:first-child { font-size:1.04rem; line-height:1.75; }
+.skills__groups { gap:.85rem; }
+.skill-group {
+  min-height:0; padding:1.25rem 1.35rem;
+  border-radius:var(--card-radius);
+}
+.skill-group__title { margin-bottom:.85rem; }
+.skill-tags { gap:.4rem; }
+.skill-tag { padding:.38rem .65rem; font-size:.76rem; }
+.projects__grid { gap:.9rem; }
+.project-card {
+  min-height:0; padding:1.35rem; border-radius:var(--card-radius);
+  display:flex; flex-direction:column; gap:.75rem;
+}
+.project-card__description { line-height:1.65; }
+.project-card__tags { gap:.38rem; margin-top:auto; }
+.project-tag { padding:.32rem .55rem; font-size:.68rem; }
+.project-card__link { margin-top:.35rem; }
+.project-card--featured {
+  display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);
+  gap:.75rem 1.5rem; padding:1.6rem;
+}
+.project-card--featured .project-card__header { grid-row:span 2; }
+.project-card--featured .project-card__description { margin:0; }
+.project-card--featured .project-card__tags,
+.project-card--featured .project-card__link { grid-column:2; }
+.project-tools { margin-bottom:1rem; padding:.8rem; gap:.75rem; }
+.experience-card { padding:clamp(1.25rem,2.5vw,2rem); }
+.timeline { padding-top:1rem; }
+.timeline-item__content { padding:1.1rem 1.25rem; }
+.exploring__grid,.github__links { gap:.85rem; }
+.exploring-card,.github-card { min-height:0; padding:1.2rem; }
+.resume { padding:clamp(1.2rem,2.5vw,2rem); }
+.resume__preview { max-width:480px; }
+.contact__content { padding:clamp(1.3rem,2.5vw,2rem); }
+.contact__links { gap:.55rem; }
+.contact-link { padding:.5rem .7rem; }
+.site-footer { padding:1.25rem 0; }
+
+@media(max-width:1100px) {
+  .hero__content,.hero-panel { min-height:0; }
+  .hero__layout { gap:.9rem; }
+  .project-card--featured { grid-column:span 12; }
+}
+@media(max-width:820px) {
+  .hero { padding-block:1.5rem 2rem; }
+  .hero__content,.hero-panel { padding:1.5rem; }
+  .section { padding-block:1.8rem; }
+  .about__content { grid-template-columns:1fr 1fr; }
+  .experience-card,.resume,.contact__content { padding:1.25rem; }
+}
+@media(max-width:600px) {
+  .workspace { padding-inline:.85rem; }
+  .workspace__topline { min-height:0; padding-block:.75rem; }
+  .hero { padding-block:1rem 1.4rem; }
+  .hero__content,.hero-panel { padding:1.15rem; border-radius:13px; }
+  .hero__title { font-size:clamp(2.45rem,11vw,3.8rem); }
+  .section { padding-block:1.35rem; }
+  .section__header { margin-bottom:.9rem; }
+  .about__content { grid-template-columns:1fr; gap:.85rem; padding:1rem; }
+  .about__content p:first-child { font-size:.96rem; }
+  .skills__groups { grid-template-columns:1fr; gap:.65rem; }
+  .skill-group,.skill-group--full { grid-column:auto; padding:1rem; }
+  .project-card,.project-card--featured {
+    grid-column:span 12; display:flex; flex-direction:column;
+    gap:.65rem; padding:1rem;
+  }
+  .project-card--featured .project-card__tags,
+  .project-card--featured .project-card__link { grid-column:auto; }
+  .experience-card,.resume,.contact__content { padding:1rem; }
+  .timeline { padding-left:1.2rem; }
+  .timeline-item__content { padding:.9rem; }
+  .exploring__grid,.github__links { grid-template-columns:1fr; }
+  .exploring-card,.github-card { padding:1rem; }
+}
