@@ -300,7 +300,8 @@ body {
     background: linear-gradient(90deg, rgba(192,244,119,.28), transparent);
 }
 .section__title { font-size: clamp(2.1rem, 4vw, 3rem); }
-.section__title::before { content: '//'; font: 500 .72em var(--mono); left: 0; top: .12em; }
+.section__title { padding-left: 0; }
+.section__title::before { content: none; }
 .about__content {
     max-width: 900px;
     padding: clamp(1.5rem, 3vw, 2.4rem);
